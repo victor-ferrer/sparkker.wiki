@@ -2,4 +2,4 @@
 
 These are the pages available in this wiki:
 - [Installation instructions](https://github.com/victor-ferrer/sparkker/wiki/Installation-instructions-(Linux))
-- Running instructions
+- [Running Instructions](https://github.com/victor-ferrer/sparkker/wiki/Running-instructions)
